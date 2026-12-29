@@ -9,7 +9,7 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@fontsource/poppins": "^5.3.1",
+    "@fontsource/poppins": "^6.0.0",
     "@tailwindcss/vite": "^4.3.5",
     "@vercel/speed-insights": "^2.1.1",
     "astro": "7.5.3",
